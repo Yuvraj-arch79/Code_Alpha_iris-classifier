@@ -47,7 +47,7 @@ iris_ml_project/
 ### 1 — Clone & install dependencies
 
 ```bash
-git clone https://github.com/<your-username>/iris-classifier.git
+git clone https://github.com/Yuvraj-arch79/Code_Alpha_iris-classifier.git
 cd iris-classifier
 pip install -r requirements.txt
 ```
